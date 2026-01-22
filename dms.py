@@ -118,9 +118,9 @@ while cap.isOpened():
         # --------------------------
         # EYES CLOSED
         # --------------------------
-        # elif left_open < EYE_CLOSED_THRESHOLD and right_open < EYE_CLOSED_THRESHOLD:
-        #     missing_counter += 1
-        #     alert_type = "EYES CLOSED"
+        elif left_open < EYE_CLOSED_THRESHOLD and right_open < EYE_CLOSED_THRESHOLD:
+            missing_counter += 1
+            alert_type = "EYES CLOSED"
 
         else:
             missing_counter = 0
@@ -181,3 +181,4 @@ while cap.isOpened():
 
 cap.release()
 cv2.destroyAllWindows()
+
